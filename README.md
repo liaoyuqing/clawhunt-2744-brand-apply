@@ -15,7 +15,7 @@
 | `demo/*.docx` | 由模板实例化并填充演示内容的成品，用于截图与页码核对 |
 | `docs/style-list.md` / `.csv` | 样式清单：样式名、字体、字号、段前段后、行距、编号绑定 |
 | `docs/pandoc-map.md` | Markdown 元素与模板样式的对应关系 |
-| `docs/images/` | 各页渲染截图 |
+| `docs/images/` | 各页渲染截图（13 张） |
 | `docs/pdf/` | 演示文档与 pandoc 结果的 PDF 渲染 |
 | `docs/test-styles.txt` / `test-pages.txt` / `test-pandoc.txt` / `test-summary.txt` | 自检输出与汇总 |
 
@@ -25,7 +25,7 @@
 2. 封面填标题、副标题、文档编号、部门、版本、日期；密级为下拉内容控件，可选 公开 / 内部 / 保密。
 3. 正文用「标题 1 / 2 / 3 / 4」样式写作，编号（1、1.1、1.1.1、1.1.1.1）自动生成，增删标题后自动重排。
 4. 目录页的目录域：`Ctrl+A` 后按 `F9`，或右键目录 → 更新域 → 更新整个目录。
-5. 页脚为「第 X 页 / 共 Y 页」，用 PAGE 与 NUMPAGES 域；封面设置为「首页不同」，因此封面不显示页眉页脚。
+5. 页脚为「第 X 页 / 共 Y 页」，用 PAGE 与 NUMPAGES 域；封面使用首页独立页眉页脚：页眉留空、页脚同样显示页码，因此封面显示「第 1 页 / 共 N 页」，其余页依次连续编号。
 6. 图表题注使用「图注 / 表注」样式，插入题注时选「图」或「表格」，编号形如 图 3-1、表 2-1（章号取自标题 1 的编号，序号用 SEQ 域）。
 
 ## 目录结构
@@ -80,13 +80,14 @@ python scripts/verify.py
 
 | 截图 | 内容 |
 | --- | --- |
-| `docs/images/report-01-cover.png` | 报告封面（密级下拉、首页不显示页眉页脚） |
+| `docs/images/report-01-cover.png` | 报告封面（密级下拉、页脚第 1 页 / 共 4 页、首页页眉留空） |
 | `docs/images/report-02-toc.png` | 报告自动目录，含 1-4 级条目与页码 |
 | `docs/images/report-03-body.png` | 报告正文与页脚「第 X 页 / 共 Y 页」 |
 | `docs/images/report-04-four-levels.png` | 四级标题 3.1.1.1 与图注、附录术语表 |
-| `docs/images/minutes-01-cover.png` | 会议纪要封面 |
+| `docs/images/minutes-01-cover.png` | 会议纪要封面（页脚第 1 页 / 共 4 页） |
 | `docs/images/minutes-03-info-table.png` | 会议信息表（时间/地点/主持人/参会人/记录人填写位） |
 | `docs/images/minutes-04-action-table.png` | 待办事项表（事项/负责人/截止日期/状态） |
+| `docs/images/proposal-01-cover.png` | 方案封面（页脚第 1 页 / 共 5 页） |
 | `docs/images/proposal-02-revision.png` | 方案修订记录表 |
 | `docs/images/proposal-03-toc.png` | 方案自动目录 |
 | `docs/images/proposal-05-appendix.png` | 方案附录与多级编号 |

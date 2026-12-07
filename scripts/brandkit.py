@@ -599,9 +599,7 @@ def build_header(section):
     add_field(p, "TITLE \\* MERGEFORMAT", "文档标题")
 
 
-def build_footer(section):
-    section.footer.is_linked_to_previous = False
-    footer = section.footer
+def _fill_footer(footer):
     p = footer.paragraphs[0]
     _set_pstyle(p, "Footer")
     p.alignment = WD_ALIGN_PARAGRAPH.CENTER
@@ -613,6 +611,19 @@ def build_footer(section):
     for run in p.runs:
         run.font.size = Pt(9)
         run.font.color.rgb = RGBColor(0x59, 0x59, 0x59)
+
+
+def build_footer(section):
+    section.footer.is_linked_to_previous = False
+    _fill_footer(section.footer)
+
+
+def build_first_page(section):
+    """The cover keeps an empty first-page header but carries the same page
+    footer, so page 1 shows 第 1 页 / 共 N 页."""
+    section.first_page_header.is_linked_to_previous = False
+    section.first_page_footer.is_linked_to_previous = False
+    _fill_footer(section.first_page_footer)
 
 
 def cover(doc, kind, subtitle, meta_lines, classification="内部"):

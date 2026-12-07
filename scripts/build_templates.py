@@ -49,6 +49,7 @@ def page_furniture(doc):
     section = doc.sections[0]
     bk.build_header(section)
     bk.build_footer(section)
+    bk.build_first_page(section)
 
 
 def strip_body_from_first_heading(doc):

@@ -46,9 +46,8 @@ def check_pdf(name):
     pages = page_texts(pdf)
     total = len(pages)
     check("%s 页数为 %d，满足 3 页以上" % (name, total), total >= 3)
-    check("%s 封面无页脚页码" % name, "共" not in pages[0] and "第" not in pages[0])
     ok_footers = True
-    for index in range(1, total):
+    for index in range(0, total):
         expected = "第 %d 页 / 共 %d 页" % (index + 1, total)
         if expected not in pages[index].replace("\n", " "):
             ok_footers = False

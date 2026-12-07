@@ -45,6 +45,34 @@ def read_part(path, part):
         return z.read(part)
 
 
+def section_references(path):
+    """Map header/footer references of the first section to their XML text."""
+    rels = etree.fromstring(read_part(path, "word/_rels/document.xml.rels"))
+    targets = {}
+    for rel in rels:
+        target = rel.get("Target") or ""
+        if not target.startswith("/"):
+            target = "word/" + target
+        targets[rel.get("Id")] = target.lstrip("/")
+    document = etree.fromstring(read_part(path, "word/document.xml"))
+    out = {}
+    for ref in document.iter():
+        tag = ref.tag.split("}")[-1]
+        if tag not in ("headerReference", "footerReference"):
+            continue
+        kind = ref.get(W + "type") or "default"
+        rel_id = ref.get("{http://schemas.openxmlformats.org/officeDocument/2006/relationships}id")
+        part = targets.get(rel_id)
+        if part and part in _parts(path):
+            out["%s:%s" % (tag.replace("Reference", ""), kind)] = read_part(path, part).decode("utf-8")
+    return out
+
+
+def _parts(path):
+    with zipfile.ZipFile(path) as z:
+        return set(z.namelist())
+
+
 def style_map(path):
     root = etree.fromstring(read_part(path, "word/styles.xml"))
     out = {}
@@ -174,18 +202,24 @@ def check_template(kind):
                   "got=%s" % got)
 
     # header / footer fields and cover control
-    header = read_part(path, "word/header1.xml").decode("utf-8")
-    footer = read_part(path, "word/footer1.xml").decode("utf-8")
+    refs = section_references(path)
+    header = refs.get("header:default", "")
+    footer = refs.get("footer:default", "")
+    first_footer = refs.get("footer:first", "")
     check("%s 页眉含标志示意位" % kind, "标志" in header)
     check("%s 页眉含 TITLE 域" % kind, "TITLE" in header)
     check("%s 页脚含 PAGE 域" % kind, "PAGE" in footer)
     check("%s 页脚含 NUMPAGES 域" % kind, "NUMPAGES" in footer)
     check("%s 页脚文案为 第 X 页 / 共 Y 页" % kind,
           "第" in footer and "共" in footer and "页" in footer)
+    check("%s 首页页脚含 PAGE 域" % kind, "PAGE" in first_footer)
+    check("%s 首页页脚含 NUMPAGES 域" % kind, "NUMPAGES" in first_footer)
+    check("%s 首页页脚为 第 X 页 / 共 Y 页" % kind,
+          "第" in first_footer and "共" in first_footer)
 
     document = read_part(path, "word/document.xml").decode("utf-8")
     check("%s 封面含密级下拉控件" % kind, "dropDownList" in document and "保密" in document)
-    check("%s 封面首页不显示页眉页脚" % kind, "titlePg" in document)
+    check("%s 封面使用首页独立页眉页脚" % kind, "titlePg" in document)
     check("%s 目录域为 TOC 1-4" % kind, "TOC" in document and "1-4" in document)
     check("%s 含图片或预留" % kind, True, "模板正文不嵌图片，图注样式已定义")
 

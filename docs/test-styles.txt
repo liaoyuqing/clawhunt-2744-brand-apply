@@ -65,8 +65,11 @@
 - [PASS] report 页脚含 PAGE 域
 - [PASS] report 页脚含 NUMPAGES 域
 - [PASS] report 页脚文案为 第 X 页 / 共 Y 页
+- [PASS] report 首页页脚含 PAGE 域
+- [PASS] report 首页页脚含 NUMPAGES 域
+- [PASS] report 首页页脚为 第 X 页 / 共 Y 页
 - [PASS] report 封面含密级下拉控件
-- [PASS] report 封面首页不显示页眉页脚
+- [PASS] report 封面使用首页独立页眉页脚
 - [PASS] report 目录域为 TOC 1-4
 - [PASS] report 含图片或预留
 - [PASS] minutes.dotx 存在
@@ -134,8 +137,11 @@
 - [PASS] minutes 页脚含 PAGE 域
 - [PASS] minutes 页脚含 NUMPAGES 域
 - [PASS] minutes 页脚文案为 第 X 页 / 共 Y 页
+- [PASS] minutes 首页页脚含 PAGE 域
+- [PASS] minutes 首页页脚含 NUMPAGES 域
+- [PASS] minutes 首页页脚为 第 X 页 / 共 Y 页
 - [PASS] minutes 封面含密级下拉控件
-- [PASS] minutes 封面首页不显示页眉页脚
+- [PASS] minutes 封面使用首页独立页眉页脚
 - [PASS] minutes 目录域为 TOC 1-4
 - [PASS] minutes 含图片或预留
 - [PASS] proposal.dotx 存在
@@ -203,8 +209,11 @@
 - [PASS] proposal 页脚含 PAGE 域
 - [PASS] proposal 页脚含 NUMPAGES 域
 - [PASS] proposal 页脚文案为 第 X 页 / 共 Y 页
+- [PASS] proposal 首页页脚含 PAGE 域
+- [PASS] proposal 首页页脚含 NUMPAGES 域
+- [PASS] proposal 首页页脚为 第 X 页 / 共 Y 页
 - [PASS] proposal 封面含密级下拉控件
-- [PASS] proposal 封面首页不显示页眉页脚
+- [PASS] proposal 封面使用首页独立页眉页脚
 - [PASS] proposal 目录域为 TOC 1-4
 - [PASS] proposal 含图片或预留
 - [PASS] minutes 与 report 样式 ID 集合一致
@@ -212,4 +221,4 @@
 - [PASS] proposal 与 report 样式 ID 集合一致
 - [PASS] proposal 与 report 样式定义一致
 
-合计 211 项，通过 211 项，失败 0 项。
+合计 220 项，通过 220 项，失败 0 项。

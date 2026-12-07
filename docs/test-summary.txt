@@ -15,12 +15,12 @@
 ### 生成模板与演示文档
 
 ```
-built templates\report.dotx (30995 bytes)
-built demo\report-demo.docx (51044 bytes)
-built templates\minutes.dotx (30612 bytes)
-built demo\minutes-demo.docx (30755 bytes)
-built templates\proposal.dotx (30857 bytes)
-built demo\proposal-demo.docx (31138 bytes)
+built templates\report.dotx (32178 bytes)
+built demo\report-demo.docx (52228 bytes)
+built templates\minutes.dotx (31795 bytes)
+built demo\minutes-demo.docx (31939 bytes)
+built templates\proposal.dotx (32039 bytes)
+built demo\proposal-demo.docx (32319 bytes)
 built templates\reference.docx (27613 bytes)
 done
 ```
@@ -42,7 +42,7 @@ output: demo\pandoc-sample.docx (34317 bytes)
 ### 结构检查
 
 ```
-checks: 211, passed: 211, failed: 0 -> docs\test-styles.txt
+checks: 220, passed: 220, failed: 0 -> docs\test-styles.txt
 ```
 
 ### pandoc 结果检查
@@ -82,5 +82,5 @@ report-demo: 4 pages
 ### 页面检查
 
 ```
-checks: 58, passed: 58, failed: 0 -> docs\test-pages.txt
+checks: 55, passed: 55, failed: 0 -> docs\test-pages.txt
 ```
