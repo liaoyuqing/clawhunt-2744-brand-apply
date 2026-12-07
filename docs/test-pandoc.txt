@@ -1,0 +1,39 @@
+# pandoc 转换检查
+
+- [PASS] 转换结果 demo/pandoc-sample.docx 存在
+- [PASS] reference.docx 存在
+- [PASS] 转换结果保留 reference.docx 全部样式
+- [PASS] 转换结果使用 Heading1
+- [PASS] 转换结果使用 Heading2
+- [PASS] 转换结果使用 Heading3
+- [PASS] 转换结果使用 Heading4
+- [PASS] 转换结果使用正文样式 BodyText
+- [PASS] 转换结果使用代码块样式 SourceCode
+- [PASS] 转换结果使用图注样式 ImageCaption
+- [PASS] 转换结果使用列表样式
+- [PASS] 表头行按首行样式渲染（tblLook firstRow=1）
+- [PASS] 转换结果含表格
+- [PASS] 表格套用模板表格样式 Table
+- [PASS] 转换结果内嵌图片
+- [PASS] 行内代码使用 VerbatimChar 字符样式
+- [PASS] 转换结果保留 numbering.xml
+- [PASS] 标题编号 numId=90 保留
+- [PASS] 标题 1 样式仍绑定多级编号 90
+
+## 转换后实际使用的段落样式
+
+| 样式 ID | 段落数 |
+| --- | --- |
+| Compact | 18 |
+| FirstParagraph | 10 |
+| Heading3 | 4 |
+| Heading2 | 3 |
+| Heading4 | 2 |
+| Heading1 | 1 |
+| BlockText | 1 |
+| BodyText | 1 |
+| SourceCode | 1 |
+| CaptionedFigure | 1 |
+| ImageCaption | 1 |
+
+合计 19 项，通过 19 项，失败 0 项。

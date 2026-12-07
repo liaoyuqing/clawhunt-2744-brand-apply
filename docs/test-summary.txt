@@ -1,0 +1,86 @@
+# 交付自检汇总
+
+- 生成模板与演示文档：通过
+- 生成样式清单：通过
+- pandoc 转换：通过
+- 结构检查：通过
+- pandoc 结果检查：通过
+- 渲染 PDF 与截图：通过
+- 页面检查：通过
+
+结论：全部通过
+
+## 各步骤输出
+
+### 生成模板与演示文档
+
+```
+built templates\report.dotx (30995 bytes)
+built demo\report-demo.docx (51044 bytes)
+built templates\minutes.dotx (30612 bytes)
+built demo\minutes-demo.docx (30755 bytes)
+built templates\proposal.dotx (30857 bytes)
+built demo\proposal-demo.docx (31138 bytes)
+built templates\reference.docx (27613 bytes)
+done
+```
+
+### 生成样式清单
+
+```
+styles: 35 -> docs\style-list.csv, docs\style-list.md
+```
+
+### pandoc 转换
+
+```
+pandoc: pandoc (pandoc 3.9)
+command: pandoc sample.md --reference-doc=templates\reference.docx --from=markdown --to=docx -o demo\pandoc-sample.docx
+output: demo\pandoc-sample.docx (34317 bytes)
+```
+
+### 结构检查
+
+```
+checks: 211, passed: 211, failed: 0 -> docs\test-styles.txt
+```
+
+### pandoc 结果检查
+
+```
+checks: 19, failed: 0 -> docs\test-pandoc.txt
+```
+
+### 渲染 PDF 与截图
+
+```
+exported minutes-demo.docx -> minutes-demo.pdf
+exported pandoc-sample.docx -> pandoc-sample.pdf
+exported proposal-demo.docx -> proposal-demo.pdf
+exported report-demo.docx -> report-demo.pdf
+minutes-demo: 4 pages
+  page 1 -> build\pages\minutes-demo-p1.png
+  page 2 -> build\pages\minutes-demo-p2.png
+  page 3 -> build\pages\minutes-demo-p3.png
+  page 4 -> build\pages\minutes-demo-p4.png
+pandoc-sample: 2 pages
+  page 1 -> build\pages\pandoc-sample-p1.png
+  page 2 -> build\pages\pandoc-sample-p2.png
+proposal-demo: 5 pages
+  page 1 -> build\pages\proposal-demo-p1.png
+  page 2 -> build\pages\proposal-demo-p2.png
+  page 3 -> build\pages\proposal-demo-p3.png
+  page 4 -> build\pages\proposal-demo-p4.png
+  page 5 -> build\pages\proposal-demo-p5.png
+report-demo: 4 pages
+  page 1 -> build\pages\report-demo-p1.png
+  page 2 -> build\pages\report-demo-p2.png
+  page 3 -> build\pages\report-demo-p3.png
+  page 4 -> build\pages\report-demo-p4.png
+```
+
+### 页面检查
+
+```
+checks: 58, passed: 58, failed: 0 -> docs\test-pages.txt
+```

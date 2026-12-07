@@ -1,0 +1,62 @@
+# 页面与目录检查
+
+- [PASS] report-demo.pdf 已生成
+- [PASS] report-demo 页数为 4，满足 3 页以上
+- [PASS] report-demo 封面无页脚页码
+- [PASS] report-demo 每页页脚页码连续且总页数正确
+- [PASS] report-demo 无字段错误提示
+- [PASS] report-demo 页眉显示文档标题域
+- [PASS] report-demo 页眉保留标志占位
+- [PASS] report-demo 含自动目录
+- [PASS] report-demo 目录含四级标题条目
+- [PASS] report-demo 目录条目从一级开始
+- [PASS] report-demo 目录不含占位文字
+- [PASS] report-demo.docx 已生成
+- [PASS] report-demo 文档内使用标题1
+- [PASS] report-demo 文档内使用标题2
+- [PASS] report-demo 文档内使用标题3
+- [PASS] report-demo 文档内使用标题4
+- [PASS] report-demo 文档内含表格
+- [PASS] report-demo 含自动编号表注
+- [PASS] minutes-demo.pdf 已生成
+- [PASS] minutes-demo 页数为 4，满足 3 页以上
+- [PASS] minutes-demo 封面无页脚页码
+- [PASS] minutes-demo 每页页脚页码连续且总页数正确
+- [PASS] minutes-demo 无字段错误提示
+- [PASS] minutes-demo 页眉显示文档标题域
+- [PASS] minutes-demo 页眉保留标志占位
+- [PASS] minutes-demo 含自动目录
+- [PASS] minutes-demo 目录含四级标题条目
+- [PASS] minutes-demo 目录条目从一级开始
+- [PASS] minutes-demo 目录不含占位文字
+- [PASS] minutes-demo.docx 已生成
+- [PASS] minutes-demo 文档内使用标题1
+- [PASS] minutes-demo 文档内使用标题2
+- [PASS] minutes-demo 文档内使用标题3
+- [PASS] minutes-demo 文档内使用标题4
+- [PASS] minutes-demo 文档内含表格
+- [PASS] minutes-demo 含自动编号表注
+- [PASS] proposal-demo.pdf 已生成
+- [PASS] proposal-demo 页数为 5，满足 3 页以上
+- [PASS] proposal-demo 封面无页脚页码
+- [PASS] proposal-demo 每页页脚页码连续且总页数正确
+- [PASS] proposal-demo 无字段错误提示
+- [PASS] proposal-demo 页眉显示文档标题域
+- [PASS] proposal-demo 页眉保留标志占位
+- [PASS] proposal-demo 含自动目录
+- [PASS] proposal-demo 目录含四级标题条目
+- [PASS] proposal-demo 目录条目从一级开始
+- [PASS] proposal-demo 目录不含占位文字
+- [PASS] proposal-demo.docx 已生成
+- [PASS] proposal-demo 文档内使用标题1
+- [PASS] proposal-demo 文档内使用标题2
+- [PASS] proposal-demo 文档内使用标题3
+- [PASS] proposal-demo 文档内使用标题4
+- [PASS] proposal-demo 文档内含表格
+- [PASS] proposal-demo 含自动编号表注
+- [PASS] report-demo 含自动编号图注
+- [PASS] report-demo.docx 沿用模板样式表
+- [PASS] minutes-demo.docx 沿用模板样式表
+- [PASS] proposal-demo.docx 沿用模板样式表
+
+合计 58 项，通过 58 项，失败 0 项。

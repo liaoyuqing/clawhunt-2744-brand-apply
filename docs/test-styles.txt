@@ -1,0 +1,215 @@
+# 模板结构检查
+
+- [PASS] report.dotx 存在
+- [PASS] report 的包类型是模板
+- [PASS] report 含段落样式 BodyText
+- [PASS] report 含段落样式 FirstParagraph
+- [PASS] report 含段落样式 Compact
+- [PASS] report 含段落样式 Heading1
+- [PASS] report 含段落样式 Heading2
+- [PASS] report 含段落样式 Heading3
+- [PASS] report 含段落样式 Heading4
+- [PASS] report 含段落样式 Title
+- [PASS] report 含段落样式 Subtitle
+- [PASS] report 含段落样式 CoverMeta
+- [PASS] report 含段落样式 Classification
+- [PASS] report 含段落样式 TOCHeading
+- [PASS] report 含段落样式 TOC1
+- [PASS] report 含段落样式 TOC2
+- [PASS] report 含段落样式 TOC3
+- [PASS] report 含段落样式 TOC4
+- [PASS] report 含段落样式 ListBullet
+- [PASS] report 含段落样式 ListNumber
+- [PASS] report 含段落样式 BlockText
+- [PASS] report 含段落样式 SourceCode
+- [PASS] report 含段落样式 ImageCaption
+- [PASS] report 含段落样式 TableCaption
+- [PASS] report 含段落样式 TableText
+- [PASS] report 含段落样式 TableHeader
+- [PASS] report 含段落样式 FormLabel
+- [PASS] report 含段落样式 FormValue
+- [PASS] report 含段落样式 CaptionedFigure
+- [PASS] report 含段落样式 Header
+- [PASS] report 含段落样式 Footer
+- [PASS] report 含段落样式 Author
+- [PASS] report 含段落样式 Date
+- [PASS] report 含字符样式 VerbatimChar
+- [PASS] report 含表格样式 Table
+- [PASS] report 含表格样式 FormTable
+- [PASS] report 标题1 绑定多级编号 90/级别0
+- [PASS] report 标题1 设置大纲级别 0
+- [PASS] report 标题2 绑定多级编号 90/级别1
+- [PASS] report 标题2 设置大纲级别 1
+- [PASS] report 标题3 绑定多级编号 90/级别2
+- [PASS] report 标题3 设置大纲级别 2
+- [PASS] report 标题4 绑定多级编号 90/级别3
+- [PASS] report 标题4 设置大纲级别 3
+- [PASS] report 表头行品牌色底 1F4E79
+- [PASS] report 表头行白色文字
+- [PASS] report 斑马纹底纹 F2F6FA
+- [PASS] report 单元格左右内边距 108 twips
+- [PASS] report 含编号定义 numId=90
+- [PASS] report 编号 numId=90 的 abstractNum 存在
+- [PASS] report numId=90 级别0 文本为 %1
+- [PASS] report numId=90 级别1 文本为 %1.%2
+- [PASS] report numId=90 级别2 文本为 %1.%2.%3
+- [PASS] report numId=90 级别3 文本为 %1.%2.%3.%4
+- [PASS] report 含编号定义 numId=91
+- [PASS] report 编号 numId=91 的 abstractNum 存在
+- [PASS] report numId=91 级别0 文本为 •
+- [PASS] report 含编号定义 numId=92
+- [PASS] report 编号 numId=92 的 abstractNum 存在
+- [PASS] report numId=92 级别0 文本为 %1.
+- [PASS] report 页眉含标志占位
+- [PASS] report 页眉含 TITLE 域
+- [PASS] report 页脚含 PAGE 域
+- [PASS] report 页脚含 NUMPAGES 域
+- [PASS] report 页脚文案为 第 X 页 / 共 Y 页
+- [PASS] report 封面含密级下拉控件
+- [PASS] report 封面首页不显示页眉页脚
+- [PASS] report 目录域为 TOC 1-4
+- [PASS] report 含图片或预留
+- [PASS] minutes.dotx 存在
+- [PASS] minutes 的包类型是模板
+- [PASS] minutes 含段落样式 BodyText
+- [PASS] minutes 含段落样式 FirstParagraph
+- [PASS] minutes 含段落样式 Compact
+- [PASS] minutes 含段落样式 Heading1
+- [PASS] minutes 含段落样式 Heading2
+- [PASS] minutes 含段落样式 Heading3
+- [PASS] minutes 含段落样式 Heading4
+- [PASS] minutes 含段落样式 Title
+- [PASS] minutes 含段落样式 Subtitle
+- [PASS] minutes 含段落样式 CoverMeta
+- [PASS] minutes 含段落样式 Classification
+- [PASS] minutes 含段落样式 TOCHeading
+- [PASS] minutes 含段落样式 TOC1
+- [PASS] minutes 含段落样式 TOC2
+- [PASS] minutes 含段落样式 TOC3
+- [PASS] minutes 含段落样式 TOC4
+- [PASS] minutes 含段落样式 ListBullet
+- [PASS] minutes 含段落样式 ListNumber
+- [PASS] minutes 含段落样式 BlockText
+- [PASS] minutes 含段落样式 SourceCode
+- [PASS] minutes 含段落样式 ImageCaption
+- [PASS] minutes 含段落样式 TableCaption
+- [PASS] minutes 含段落样式 TableText
+- [PASS] minutes 含段落样式 TableHeader
+- [PASS] minutes 含段落样式 FormLabel
+- [PASS] minutes 含段落样式 FormValue
+- [PASS] minutes 含段落样式 CaptionedFigure
+- [PASS] minutes 含段落样式 Header
+- [PASS] minutes 含段落样式 Footer
+- [PASS] minutes 含段落样式 Author
+- [PASS] minutes 含段落样式 Date
+- [PASS] minutes 含字符样式 VerbatimChar
+- [PASS] minutes 含表格样式 Table
+- [PASS] minutes 含表格样式 FormTable
+- [PASS] minutes 标题1 绑定多级编号 90/级别0
+- [PASS] minutes 标题1 设置大纲级别 0
+- [PASS] minutes 标题2 绑定多级编号 90/级别1
+- [PASS] minutes 标题2 设置大纲级别 1
+- [PASS] minutes 标题3 绑定多级编号 90/级别2
+- [PASS] minutes 标题3 设置大纲级别 2
+- [PASS] minutes 标题4 绑定多级编号 90/级别3
+- [PASS] minutes 标题4 设置大纲级别 3
+- [PASS] minutes 表头行品牌色底 1F4E79
+- [PASS] minutes 表头行白色文字
+- [PASS] minutes 斑马纹底纹 F2F6FA
+- [PASS] minutes 单元格左右内边距 108 twips
+- [PASS] minutes 含编号定义 numId=90
+- [PASS] minutes 编号 numId=90 的 abstractNum 存在
+- [PASS] minutes numId=90 级别0 文本为 %1
+- [PASS] minutes numId=90 级别1 文本为 %1.%2
+- [PASS] minutes numId=90 级别2 文本为 %1.%2.%3
+- [PASS] minutes numId=90 级别3 文本为 %1.%2.%3.%4
+- [PASS] minutes 含编号定义 numId=91
+- [PASS] minutes 编号 numId=91 的 abstractNum 存在
+- [PASS] minutes numId=91 级别0 文本为 •
+- [PASS] minutes 含编号定义 numId=92
+- [PASS] minutes 编号 numId=92 的 abstractNum 存在
+- [PASS] minutes numId=92 级别0 文本为 %1.
+- [PASS] minutes 页眉含标志占位
+- [PASS] minutes 页眉含 TITLE 域
+- [PASS] minutes 页脚含 PAGE 域
+- [PASS] minutes 页脚含 NUMPAGES 域
+- [PASS] minutes 页脚文案为 第 X 页 / 共 Y 页
+- [PASS] minutes 封面含密级下拉控件
+- [PASS] minutes 封面首页不显示页眉页脚
+- [PASS] minutes 目录域为 TOC 1-4
+- [PASS] minutes 含图片或预留
+- [PASS] proposal.dotx 存在
+- [PASS] proposal 的包类型是模板
+- [PASS] proposal 含段落样式 BodyText
+- [PASS] proposal 含段落样式 FirstParagraph
+- [PASS] proposal 含段落样式 Compact
+- [PASS] proposal 含段落样式 Heading1
+- [PASS] proposal 含段落样式 Heading2
+- [PASS] proposal 含段落样式 Heading3
+- [PASS] proposal 含段落样式 Heading4
+- [PASS] proposal 含段落样式 Title
+- [PASS] proposal 含段落样式 Subtitle
+- [PASS] proposal 含段落样式 CoverMeta
+- [PASS] proposal 含段落样式 Classification
+- [PASS] proposal 含段落样式 TOCHeading
+- [PASS] proposal 含段落样式 TOC1
+- [PASS] proposal 含段落样式 TOC2
+- [PASS] proposal 含段落样式 TOC3
+- [PASS] proposal 含段落样式 TOC4
+- [PASS] proposal 含段落样式 ListBullet
+- [PASS] proposal 含段落样式 ListNumber
+- [PASS] proposal 含段落样式 BlockText
+- [PASS] proposal 含段落样式 SourceCode
+- [PASS] proposal 含段落样式 ImageCaption
+- [PASS] proposal 含段落样式 TableCaption
+- [PASS] proposal 含段落样式 TableText
+- [PASS] proposal 含段落样式 TableHeader
+- [PASS] proposal 含段落样式 FormLabel
+- [PASS] proposal 含段落样式 FormValue
+- [PASS] proposal 含段落样式 CaptionedFigure
+- [PASS] proposal 含段落样式 Header
+- [PASS] proposal 含段落样式 Footer
+- [PASS] proposal 含段落样式 Author
+- [PASS] proposal 含段落样式 Date
+- [PASS] proposal 含字符样式 VerbatimChar
+- [PASS] proposal 含表格样式 Table
+- [PASS] proposal 含表格样式 FormTable
+- [PASS] proposal 标题1 绑定多级编号 90/级别0
+- [PASS] proposal 标题1 设置大纲级别 0
+- [PASS] proposal 标题2 绑定多级编号 90/级别1
+- [PASS] proposal 标题2 设置大纲级别 1
+- [PASS] proposal 标题3 绑定多级编号 90/级别2
+- [PASS] proposal 标题3 设置大纲级别 2
+- [PASS] proposal 标题4 绑定多级编号 90/级别3
+- [PASS] proposal 标题4 设置大纲级别 3
+- [PASS] proposal 表头行品牌色底 1F4E79
+- [PASS] proposal 表头行白色文字
+- [PASS] proposal 斑马纹底纹 F2F6FA
+- [PASS] proposal 单元格左右内边距 108 twips
+- [PASS] proposal 含编号定义 numId=90
+- [PASS] proposal 编号 numId=90 的 abstractNum 存在
+- [PASS] proposal numId=90 级别0 文本为 %1
+- [PASS] proposal numId=90 级别1 文本为 %1.%2
+- [PASS] proposal numId=90 级别2 文本为 %1.%2.%3
+- [PASS] proposal numId=90 级别3 文本为 %1.%2.%3.%4
+- [PASS] proposal 含编号定义 numId=91
+- [PASS] proposal 编号 numId=91 的 abstractNum 存在
+- [PASS] proposal numId=91 级别0 文本为 •
+- [PASS] proposal 含编号定义 numId=92
+- [PASS] proposal 编号 numId=92 的 abstractNum 存在
+- [PASS] proposal numId=92 级别0 文本为 %1.
+- [PASS] proposal 页眉含标志占位
+- [PASS] proposal 页眉含 TITLE 域
+- [PASS] proposal 页脚含 PAGE 域
+- [PASS] proposal 页脚含 NUMPAGES 域
+- [PASS] proposal 页脚文案为 第 X 页 / 共 Y 页
+- [PASS] proposal 封面含密级下拉控件
+- [PASS] proposal 封面首页不显示页眉页脚
+- [PASS] proposal 目录域为 TOC 1-4
+- [PASS] proposal 含图片或预留
+- [PASS] minutes 与 report 样式 ID 集合一致
+- [PASS] minutes 与 report 样式定义一致
+- [PASS] proposal 与 report 样式 ID 集合一致
+- [PASS] proposal 与 report 样式定义一致
+
+合计 211 项，通过 211 项，失败 0 项。
