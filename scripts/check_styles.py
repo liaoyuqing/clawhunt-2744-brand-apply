@@ -176,7 +176,7 @@ def check_template(kind):
     # header / footer fields and cover control
     header = read_part(path, "word/header1.xml").decode("utf-8")
     footer = read_part(path, "word/footer1.xml").decode("utf-8")
-    check("%s 页眉含标志占位" % kind, "标志" in header)
+    check("%s 页眉含标志示意位" % kind, "标志" in header)
     check("%s 页眉含 TITLE 域" % kind, "TITLE" in header)
     check("%s 页脚含 PAGE 域" % kind, "PAGE" in footer)
     check("%s 页脚含 NUMPAGES 域" % kind, "NUMPAGES" in footer)

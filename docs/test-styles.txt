@@ -60,7 +60,7 @@
 - [PASS] report 含编号定义 numId=92
 - [PASS] report 编号 numId=92 的 abstractNum 存在
 - [PASS] report numId=92 级别0 文本为 %1.
-- [PASS] report 页眉含标志占位
+- [PASS] report 页眉含标志示意位
 - [PASS] report 页眉含 TITLE 域
 - [PASS] report 页脚含 PAGE 域
 - [PASS] report 页脚含 NUMPAGES 域
@@ -129,7 +129,7 @@
 - [PASS] minutes 含编号定义 numId=92
 - [PASS] minutes 编号 numId=92 的 abstractNum 存在
 - [PASS] minutes numId=92 级别0 文本为 %1.
-- [PASS] minutes 页眉含标志占位
+- [PASS] minutes 页眉含标志示意位
 - [PASS] minutes 页眉含 TITLE 域
 - [PASS] minutes 页脚含 PAGE 域
 - [PASS] minutes 页脚含 NUMPAGES 域
@@ -198,7 +198,7 @@
 - [PASS] proposal 含编号定义 numId=92
 - [PASS] proposal 编号 numId=92 的 abstractNum 存在
 - [PASS] proposal numId=92 级别0 文本为 %1.
-- [PASS] proposal 页眉含标志占位
+- [PASS] proposal 页眉含标志示意位
 - [PASS] proposal 页眉含 TITLE 域
 - [PASS] proposal 页脚含 PAGE 域
 - [PASS] proposal 页脚含 NUMPAGES 域

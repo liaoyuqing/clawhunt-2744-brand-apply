@@ -46,7 +46,7 @@ docs/        样式清单、pandoc 对照、截图、PDF、自检输出
 - 正文中文宋体、西文 Times New Roman、10.5 pt、1.5 倍行距；标题黑体，一级 16 pt、二级 14 pt、三级 12 pt、四级 10.5 pt。
 - 表格样式 `品牌表格`：表头 1F4E79 底、白色加粗字，数据行斑马纹（F2F6FA），单元格左右内边距 0.19 cm，表格整体不跨页拆分。
 - 代码块 `代码块` 样式：Consolas 9 pt、浅底纹 F2F4F7、灰色细边框、左对齐。
-- 页眉：左侧「标志」占位（可直接替换为公司标志图片或文字），右侧为文档标题域（TITLE）。
+- 页眉：左侧为「标志」示意位（可直接替换为公司标志图片或文字），右侧为文档标题域（TITLE）。
 
 ## 用 pandoc 转换
 
@@ -85,7 +85,7 @@ python scripts/verify.py
 | `docs/images/report-03-body.png` | 报告正文与页脚「第 X 页 / 共 Y 页」 |
 | `docs/images/report-04-four-levels.png` | 四级标题 3.1.1.1 与图注、附录术语表 |
 | `docs/images/minutes-01-cover.png` | 会议纪要封面 |
-| `docs/images/minutes-03-info-table.png` | 会议信息表（时间/地点/主持人/参会人/记录人占位） |
+| `docs/images/minutes-03-info-table.png` | 会议信息表（时间/地点/主持人/参会人/记录人填写位） |
 | `docs/images/minutes-04-action-table.png` | 待办事项表（事项/负责人/截止日期/状态） |
 | `docs/images/proposal-02-revision.png` | 方案修订记录表 |
 | `docs/images/proposal-03-toc.png` | 方案自动目录 |

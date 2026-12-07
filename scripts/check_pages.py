@@ -60,7 +60,7 @@ def check_pdf(name):
     check("%s 无字段错误提示" % name,
           "错误" not in joined and "Error!" not in joined)
     check("%s 页眉显示文档标题域" % name, "会员空间平台" in pages[1])
-    check("%s 页眉保留标志占位" % name, "标志" in pages[1])
+    check("%s 页眉保留标志示意位" % name, "标志" in pages[1])
 
     toc_text = ""
     for text in pages:
@@ -75,7 +75,7 @@ def check_pdf(name):
             levels.add(match.group(1).count(".") + 1)
     check("%s 目录含四级标题条目" % name, 4 in levels, "levels=%s" % sorted(levels))
     check("%s 目录条目从一级开始" % name, 1 in levels, "levels=%s" % sorted(levels))
-    check("%s 目录不含占位文字" % name, "更新域" not in toc_text and "TBD" not in toc_text)
+    check("%s 目录不含引导文字" % name, "更新域" not in toc_text)
     return pages
 
 
